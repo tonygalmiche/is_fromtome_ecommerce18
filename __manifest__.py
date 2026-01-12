@@ -14,8 +14,10 @@ InfoSaône - Module Odoo 18 de e-commerce pour Fromtome
         'base',
         'product',
         'website_sale',
+        'payment',
     ],
     'data' : [
+        'views/payment_transaction_views.xml',
     ],
     'installable': True,
     'application': True,
